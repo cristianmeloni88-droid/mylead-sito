@@ -1,9 +1,19 @@
 {
   "apps": [
     {
+      "nome": "Audible - IT",
+      "link": "https://www.audible.it",
+      "img": "https://static.mylead.global/img/programs/logo/affiliate_programs_5_24551700733398_light.webp"
+    },
+    {
       "nome": "Elitedate.sk",
       "link": "https://www.elitedate.sk/",
       "img": "https://static.mylead.global/img/programs/logo/affiliate_programs_24_ebf603631730348291_light.webp"
+    },
+    {
+      "nome": "Surveoo - IT",
+      "link": "https://www.surveoo.com/en/landing/1?trans=",
+      "img": "https://static.mylead.global/img/programs/logo/program_2503_1699629919_opt.webp"
     },
     {
       "nome": "Victoria Milan - Tier1",
@@ -14,6 +24,16 @@
       "nome": "3DXChat",
       "link": "https://3dxchat.com/",
       "img": "https://static.mylead.global/img/programs/logo/affiliate_programs_37_169261730297478_light.webp"
+    },
+    {
+      "nome": "CarineAmici - IT",
+      "link": "https://www.carineamici.com",
+      "img": "https://static.mylead.global/img/programs/logo/affiliate_programs_4_13671730348250_light.webp"
+    },
+    {
+      "nome": "Ragazzesole - IT",
+      "link": "https://ragazzesole.com/landing",
+      "img": "https://static.mylead.global/img/programs/logo/affiliate_programs_4_51871730348440_light.webp"
     },
     {
       "nome": "FamilyCheaters",
@@ -111,6 +131,11 @@
       "nome": "Hero Wars: Dominion Era - DESKTOP",
       "link": "https://www.hero-wars.com/landings/loot11g/en/",
       "img": "https://static.mylead.global/img/programs/logo/program_506698_1732544039_light.jpeg"
+    },
+    {
+      "nome": "Amazon - Betckey",
+      "link": "https://www.amazon.com/stores/BETCKEY/page/08F63F9F-8755-4784-851A-B0E88E052A1B?ref_=ast_bln&store_ref=bl_ast_dp_brandLogo_sto",
+      "img": "https://static.mylead.global/img/programs/logo/affiliate_programs_208_971551748030835_light.png"
     },
     {
       "nome": "Amazon - ScottEdward",
